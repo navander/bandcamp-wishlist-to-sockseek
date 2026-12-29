@@ -1,13 +1,10 @@
 # Bandcamp wishlist to Sockseek
 
 Exports a public Bandcamp wishlist as a CSV for
-[Sockseek](https://github.com/fiso64/sockseek), from the browser (Tampermonkey or
-Violentmonkey) or the command line.
+[Sockseek](https://github.com/fiso64/sockseek), from the browser with Tampermonkey or
+Violentmonkey.
 
-## In the browser
-
-When Bandcamp challenges command-line requests, export from the browser session
-instead:
+## Usage
 
 1. Install Tampermonkey or Violentmonkey.
 2. Create a new userscript and paste in
@@ -24,22 +21,4 @@ populated, so Sockseek can index albums even when Bandcamp shows no tracklist. P
 it to Sockseek with `--input-type csv --artist-col Artist --title-col Title
 --album-col Album`.
 
-## From the command line
-
-If Bandcamp allows direct requests from your network, export one or more public
-wishlists with:
-
-```sh
-python3 bandcamp_wishlist_to_sockseek.py \
-  https://bandcamp.com/fan-one https://bandcamp.com/fan-two \
-  --output sockseek.csv
-```
-
-Wishlisted songs become song rows; albums become album rows with a blank `Title`.
-Duplicate rows are removed, and release pages are not fetched.
-
-## Tests
-
-```sh
-python3 -m unittest
-```
+Duplicate rows are removed.
