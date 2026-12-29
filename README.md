@@ -6,7 +6,7 @@ Violentmonkey.
 
 ## Usage
 
-1. Install Tampermonkey or Violentmonkey.
+1. Install Tampermonkey or Violentmonkey as browser addon.
 2. Create a new userscript and paste in
    [`bandcamp-wishlist-to-sockseek.user.js`](./bandcamp-wishlist-to-sockseek.user.js).
 3. Save the script, open or reload a public Bandcamp wishlist, and click **Export
